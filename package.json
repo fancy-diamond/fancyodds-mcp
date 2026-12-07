@@ -1,0 +1,24 @@
+{
+  "name": "fancyodds-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Fancy Odds API: search the API docs and read live cricket fancy, session, bookmaker and match odds and results from Claude, Cursor and other MCP clients.",
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "cricket", "odds", "fancy-api", "session-fancy", "bookmaker", "sports-data", "odds-api"],
+  "homepage": "https://fancyodds.live/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/fancy-diamond/fancyodds-mcp.git" },
+  "bugs": { "url": "https://github.com/fancy-diamond/fancyodds-mcp/issues" },
+  "license": "MIT",
+  "author": "The Fancy Odds team",
+  "type": "module",
+  "bin": { "fancyodds-mcp": "src/stdio.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "start": "node src/stdio.js",
+    "start:http": "node src/http.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
