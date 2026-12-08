@@ -25,6 +25,12 @@ Fancy Odds is an independent API provider, not run by or affiliated with Diamond
 
 Every tool is read-only. Nothing here can change an account.
 
+## Try it before you install
+
+[![Fancy Odds API MCP server](https://glama.ai/mcp/servers/fancy-diamond/fancyodds-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fancy-diamond/fancyodds-mcp)
+
+The [Glama listing](https://glama.ai/mcp/servers/fancy-diamond/fancyodds-mcp) shows every tool and the server's quality score. You can also call the hosted server from your browser with the [MCP Inspector](https://glama.ai/mcp/inspector): give it `https://mcp.fancyodds.live/mcp`.
+
 ## Two ways to connect
 
 ### 1. Hosted: nothing to install
