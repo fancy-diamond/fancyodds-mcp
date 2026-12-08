@@ -11,7 +11,7 @@
   "type": "module",
   "bin": { "fancyodds-mcp": "src/stdio.js" },
   "files": ["src", "README.md", "LICENSE"],
-  "engines": { "node": ">=18.17" },
+  "engines": { "node": ">=20" },
   "scripts": {
     "start": "node src/stdio.js",
     "start:http": "node src/http.js",

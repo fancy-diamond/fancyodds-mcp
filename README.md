@@ -82,7 +82,7 @@ Cursor, Claude Desktop and other clients that take a JSON config:
 
 Ask for a sandbox key at https://fancyodds.live/#contact.
 
-Needs Node 18.17 or later.
+Needs Node 20 or later.
 
 ## Good to know
 
