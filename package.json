@@ -1,6 +1,6 @@
 {
   "name": "fancyodds-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for the Fancy Odds API: search the API docs and read live cricket fancy, session, bookmaker and match odds and results from Claude, Cursor and other MCP clients.",
   "keywords": ["mcp", "model-context-protocol", "mcp-server", "cricket", "odds", "fancy-api", "session-fancy", "bookmaker", "sports-data", "odds-api"],
   "homepage": "https://fancyodds.live/mcp",

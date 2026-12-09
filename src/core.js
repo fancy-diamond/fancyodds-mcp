@@ -4,7 +4,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import * as z from 'zod'
 
-export const VERSION = '1.0.0'
+export const VERSION = '1.0.1'
 
 export const BRAND = {
   key: 'fancyodds',
