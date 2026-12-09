@@ -64,7 +64,7 @@ Run the server on your own machine with your key. The API accepts a key only fro
 Claude Code:
 
 ```
-claude mcp add fancyodds --env FANCYODDS_KEY=fg_test_… -- npx -y github:fancy-diamond/fancyodds-mcp
+claude mcp add fancyodds --env FANCYODDS_KEY=fg_test_… -- npx -y fancyodds-mcp
 ```
 
 Cursor, Claude Desktop and other clients that take a JSON config:
@@ -74,7 +74,7 @@ Cursor, Claude Desktop and other clients that take a JSON config:
   "mcpServers": {
     "fancyodds": {
       "command": "npx",
-      "args": ["-y", "github:fancy-diamond/fancyodds-mcp"],
+      "args": ["-y", "fancyodds-mcp"],
       "env": { "FANCYODDS_KEY": "fg_test_…" }
     }
   }
