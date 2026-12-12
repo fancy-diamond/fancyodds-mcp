@@ -7,6 +7,7 @@ Fancy Odds is an independent API provider, not run by or affiliated with Diamond
 - Website: https://fancyodds.live
 - API reference: https://docs.fancyodds.live/
 - Code examples: https://github.com/fancy-diamond/fancyodds-api-examples
+- Official SDKs for Node.js and Python: `npm install fancyodds` / `pip install fancyodds` (https://github.com/fancy-diamond/fancyodds-sdk)
 
 ## What an agent can do with it
 
