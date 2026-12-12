@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fancyodds": {
+      "type": "http",
+      "url": "https://mcp.fancyodds.live/mcp"
+    }
+  }
+}
