@@ -5,6 +5,8 @@ Lets Claude, Cursor and other [MCP](https://modelcontextprotocol.io) clients wor
 Fancy Odds is an independent API provider, not run by or affiliated with Diamond Exchange or Betfair.
 
 - Website: https://fancyodds.live
+- Get a sandbox key: [enquiry form](https://fancyodds.live/fancy-odds-api#contact)
+- What the feed covers: [fancy and session odds](https://fancyodds.live/fancy-odds-api), [bookmaker rates](https://fancyodds.live/bookmaker-api), [cricket odds](https://fancyodds.live/cricket-odds-api)
 - API reference: https://docs.fancyodds.live/
 - Code examples: https://github.com/fancy-diamond/fancyodds-api-examples
 - Official SDKs for Node.js and Python: `npm install fancyodds` / `pip install fancyodds` (https://github.com/fancy-diamond/fancyodds-sdk)
@@ -87,7 +89,7 @@ Cursor, Claude Desktop and other clients that take a JSON config:
 | `FANCYODDS_KEY` | Your key. `fg_test_…` calls the sandbox, `fg_live_…` the live API. Without it only the documentation tools work. |
 | `FANCYODDS_BASE_URL` | Optional. A base URL, if it is not the one the key's prefix implies. |
 
-Ask for a sandbox key at https://fancyodds.live/#contact.
+Ask for a sandbox key with the [enquiry form](https://fancyodds.live/fancy-odds-api#contact).
 
 Needs Node 20 or later.
 
